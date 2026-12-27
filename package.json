@@ -1,0 +1,34 @@
+{
+  "name": "av-share",
+  "version": "1.0.0",
+  "description": "AV Share (Access & Value) — Peer-to-Peer Item Sharing & Rental E-Commerce Web Application. Borrow More. Buy Less.",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/db/seed.js",
+    "init-db": "node src/db/init.js"
+  },
+  "keywords": [
+    "p2p-rental",
+    "sharing-economy",
+    "item-sharing",
+    "express",
+    "sqlite",
+    "av-share"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "multer": "^2.0.0",
+    "razorpay": "^2.9.5"
+  }
+}
